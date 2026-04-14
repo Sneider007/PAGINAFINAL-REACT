@@ -12,6 +12,8 @@ import AttachMoneyIcon from "@mui/icons-material/AttachMoney";
 import MenuIcon from "@mui/icons-material/Menu";
 import CloseIcon from "@mui/icons-material/Close";
 
+import { useAuth } from "../../auth/context/auth.context";
+
 const iconStyle = {
   fontSize: 18,
 };
@@ -43,6 +45,7 @@ const navLinks = [
 
 export const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
+  const { user } = useAuth();
 
   return (
     <>
@@ -103,7 +106,7 @@ export const Header = () => {
               }}
               startIcon={<AccountCircleIcon />}
             >
-              Perfil
+              {user?.email || "Perfil"}
             </Button>
           </Box>
 
@@ -196,7 +199,7 @@ export const Header = () => {
             }}
             startIcon={<AccountCircleIcon />}
           >
-            Perfil
+            {user?.email || "Perfil"}
           </Button>
         </Stack>
       </Drawer>
