@@ -26,7 +26,7 @@ export default function Dashboard() {
 
     const handleLogout = () => {
         logout();
-        navigate("/perfil");
+        navigate("/", { replace: true });
     };
 
     const loadclientess = async () => {

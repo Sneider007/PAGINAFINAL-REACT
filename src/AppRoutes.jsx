@@ -14,7 +14,7 @@ import Nosotros from "./features/view/components/nosotros";
 import { Admin } from "./features/view/components/Admin";
 
 // dashboard de clientes
-import Dashboard from "./Appnode.jsx";
+import PrivateRoute from "./shared/components/PrivateRoute";
 
 export const AppRoutes = () => {
   return (
@@ -49,7 +49,7 @@ export const AppRoutes = () => {
             <Route path="/perfil" element={<Sesion />} />
             <Route path="/nosotros" element={<Nosotros />} />
             <Route path="/admin" element={<Admin />} />
-            <Route path="/clientes" element={<Dashboard />} />
+            <Route path="/clientes" element={<PrivateRoute />} />
           </Routes>
         </Box>
 
