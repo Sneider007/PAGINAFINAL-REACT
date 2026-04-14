@@ -1,5 +1,5 @@
 import React from 'react';
-import { useAuth } from '../../auth/context/auth.context';
+import { useAuth } from '../../features/auth/context/auth.context';
 import Dashboard from '../../Appnode';
 import AccessDenied from './AccessDenied';
 
