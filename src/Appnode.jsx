@@ -26,7 +26,7 @@ export default function Dashboard() {
 
     const handleLogout = () => {
         logout();
-        navigate("/", { replace: true });
+        window.location.href = "https://paginafinal-react.vercel.app/";
     };
 
     const loadclientess = async () => {
